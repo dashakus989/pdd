@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".page1">
+
+    <ImageView
+        android:id="@+id/imageView"
+        android:layout_width="419dp"
+        android:layout_height="161dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/image1" />
+
+    <TextView
+        android:id="@+id/vopr1"
+        android:layout_width="334dp"
+        android:layout_height="86dp"
+        android:layout_marginTop="31dp"
+        android:paddingTop="30dp"
+        android:text="При повороте направо Вы должны уступить дорогу:"
+        android:textAlignment="center"
+        android:textSize="24dp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/imageView" />
+
+    <Button
+        android:id="@+id/buttonVopr1"
+        android:layout_width="334dp"
+        android:layout_height="56dp"
+        android:layout_marginTop="31dp"
+        android:backgroundTint="#D3D3D3"
+        android:onClick="vopr1"
+        android:text="1. Только велосипедисту"
+        android:textAlignment="textStart"
+        android:textColor="@color/black"
+        android:textSize="20dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/vopr1" />
+
+    <Button
+        android:id="@+id/buttonVopr2"
+        android:layout_width="334dp"
+        android:layout_height="56dp"
+        android:layout_marginTop="31dp"
+        android:backgroundTint="#D3D3D3"
+        android:text="2. Только пешеходам"
+        android:textAlignment="textStart"
+        android:textColor="@color/black"
+        android:textSize="20dp"
+        android:onClick="vopr2"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/buttonVopr1"
+        tools:layout_editor_absoluteX="42dp" />
+
+    <Button
+        android:id="@+id/buttonVopr3"
+        android:layout_width="334dp"
+        android:layout_height="56dp"
+        android:layout_marginTop="31dp"
+        android:backgroundTint="#D3D3D3"
+        android:text="3. Велосипедисту и пешеходу"
+        android:textAlignment="textStart"
+        android:textColor="@color/black"
+        android:textSize="20dp"
+        android:onClick="vopr3"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/buttonVopr2"
+        tools:layout_editor_absoluteX="42dp" />
+
+    <Button
+        android:id="@+id/buttonVopr4"
+        android:layout_width="334dp"
+        android:layout_height="56dp"
+        android:layout_marginTop="31dp"
+        android:backgroundTint="#D3D3D3"
+        android:onClick="vopr4"
+        android:text="4. Никому"
+        android:textAlignment="textStart"
+        android:textColor="@color/black"
+        android:textSize="20dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.506"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/buttonVopr3" />
+
+    <TextView
+        android:id="@+id/wrongText"
+        android:layout_width="137dp"
+        android:layout_height="23dp"
+        android:text="Неправильно!"
+        android:textAlignment="center"
+        android:textSize="20dp"
+        android:textStyle="bold"
+        android:visibility="invisible"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/buttonVopr4" />
+</androidx.constraintlayout.widget.ConstraintLayout>
